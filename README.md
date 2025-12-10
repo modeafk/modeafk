@@ -1,4 +1,4 @@
-# 👋 ¡Hola! Soy Marcelo Torres (modeafk)
+#  ¡Hola! Soy Marcelo Torres 
 
 Estudiante de Ciencia de la Computación en la Universidad Católica San Pablo. Me apasiona construir soluciones backend bien estructuradas, diseñar modelos de datos limpios y resolver problemas algorítmicos que requieren análisis cuidadoso. Aquí encontrarás proyectos académicos sólidos, prototipos para cursos de ingeniería de software y colecciones de ejercicios de programación competitiva.
 
